@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>game</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500">
+    <h1 class="text-center text-[50px] pt-5 font-bold">সংখ্যার খেলা</h1>
+    <!-- page-1  start-->
+    <div class="py-[50px]" id="page1">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center rounded-[40px]"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[10px]">
+          চলুন শুরু করি!
+        </h2>
+        <input
+          type="text"
+          placeholder="এখানে আপনার নাম লিখুন"
+          class="py-[20px] mt-[50px] w-[600px] mx-auto text-[18px] text-blue-600 rounded-[79px] pl-[50px] block font-bold bg-white"
+          id="inputPage1"
+        />
+        <button
+          class="py-[20px] mt-[250px] w-[150px] text-[20px] text-white font-bold bg-[#ff6347] rounded-[53px] cursor-pointer"
+          id="btnPage1"
+        >
+          চাপুন
+        </button>
+        <div
+          class="py-[10px] mt-[50px] rounded-[10px] bg-white w-[600px] mx-auto hidden"
+          id="warnTxtPage1"
+        >
+          <h2 class="font-bold text-[25px] text-[#CC3030] text-center">
+            সতর্কতা❗অনুগ্রহ করে আপনার নাম লিখুন
+          </h2>
+        </div>
+      </div>
+    </div>
+    <!-- page-1 end-->
+
+    <!-- page-2  start-->
+    <div class="py-[50px] hidden" id="page2">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page2">
+          প্রথম খেলোয়ার
+        </h2>
+        <input
+          type="number"
+          placeholder="এখানে আপনার ইচ্ছামতো নাম্বার লিখুন"
+          class="py-[20px] mt-[50px] w-[600px] mx-auto text-[18px] text-blue-600 rounded-[79px] pl-[50px] block font-bold bg-white"
+          id="inputPage2"
+        />
+        <button
+          class="py-[20px] mt-[250px] w-[150px] text-[20px] text-white font-bold bg-[#ff6347] rounded-[53px] cursor-pointer"
+          id="btnPage2"
+        >
+          এগিয়ে যাও
+        </button>
+        <div
+          class="py-[10px] mt-[50px] rounded-[10px] bg-white w-[600px] mx-auto hidden"
+          id="warnTxtPage2"
+        >
+          <h2 class="font-bold text-[25px] text-[#CC3030] text-center">
+            সতর্কতা❗অনুগ্রহ করে একটি সংখ্যা লিখুন
+          </h2>
+        </div>
+      </div>
+    </div>
+    <!-- page-2 end-->
+
+    <!-- page-3  start-->
+    <div class="py-[50px] hidden" id="page3">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page3">
+          দ্বিতীয় খেলোয়াড়
+        </h2>
+        <input
+          type="text"
+          placeholder="এখানে আপনার নাম লিখুন "
+          class="py-[20px] mt-[50px] w-[600px] mx-auto text-[18px] text-blue-600 rounded-[79px] pl-[50px] block font-bold bg-white"
+          id="inputPage3"
+        />
+        <button
+          class="py-[20px] mt-[250px] w-[150px] text-[20px] text-white font-bold bg-[#ff6347] rounded-[53px] cursor-pointer"
+          id="btnPage3"
+        >
+          চাপুন
+        </button>
+        <div
+          class="py-[10px] mt-[50px] rounded-[10px] bg-white w-[600px] mx-auto hidden"
+          id="warnTxtPage3"
+        >
+          <h2 class="font-bold text-[25px] text-[#CC3030] text-center">
+            সতর্কতা❗অনুগ্রহ করে আপনার নাম লিখুন
+          </h2>
+        </div>
+      </div>
+    </div>
+    <!-- page-3 end-->
+
+    <!-- page-4  start-->
+    <div class="py-[50px] hidden" id="page4">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page4">
+          দ্বিতীয় খেলোয়াড়
+        </h2>
+        <input
+          type="number"
+          placeholder="এখানে অনুমানকৃত সংখ্যাটি লিখুন"
+          class="py-[20px] mt-[50px] w-[600px] mx-auto text-[18px] text-blue-600 rounded-[79px] pl-[50px] block font-bold bg-white"
+          id="inputPage4"
+        />
+        <button
+          class="py-[20px] mt-[250px] w-[150px] text-[20px] text-white font-bold bg-[#ff6347] rounded-[53px] cursor-pointer"
+          id="btnPage4"
+        >
+          এগিয়ে যাও
+        </button>
+        <div
+          class="py-[10px] mt-[50px] rounded-[10px] bg-white w-[600px] mx-auto hidden"
+          id="warnTxtPage4"
+        >
+          <h2 class="font-bold text-[25px] text-[#CC3030] text-center">
+            সতর্কতা❗অনুগ্রহ করে একটি সংখ্যা লিখুন
+          </h2>
+        </div>
+      </div>
+    </div>
+    <!-- page-4 end-->
+    <!-- page-5  start-->
+    <div class="py-[50px] hidden" id="page5">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page5">
+          congratulation you win the game
+        </h2>
+      </div>
+    </div>
+    <!-- page-5 end-->
+    <!-- page-6  start-->
+    <div class="py-[50px] hidden" id="page6">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page6">
+          Try Again
+        </h2>
+      </div>
+    </div>
+    <!-- page-6 end-->
+    <!-- page-7  start-->
+    <div class="py-[50px] hidden rounded-[5px]" id="page7">
+      <div
+        class="max-w-[1000px] mx-auto bg-[#100f36] pt-[80px] pb-[100px] text-center"
+      >
+        <h2 class="font-bold text-3xl text-white tracking-[2px]" id="h2Page7">
+          The Game is Over
+        </h2>
+      </div>
+    </div>
+    <!-- page-7 end-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
